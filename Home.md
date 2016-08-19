@@ -1,10 +1,11 @@
-# Welcome to the specta-theme wiki!
+# Welcome to the specta-theme wiki !
 
-## Here all technical informations about configuration, command and various other things.
 
-#### About CSS
+#### CSS
 
-['Introduction](CSS)
+* [About CSS](CSS)
 
-#### About HTML 
+#### HTML 
+
+* [About HTML](HTML)
 
